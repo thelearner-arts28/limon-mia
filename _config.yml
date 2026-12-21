@@ -1,0 +1,40 @@
+title: LIMON MIA
+description: মোঃ লিমন মিয়ার ব্যক্তিগত ডিজিটাল জগৎ—লেখা, ভাবনা ও ভ্রমণের গল্প।
+url: "https://thelearner-arts28.github.io"
+baseurl: "/limon-mia"
+lang: bn
+timezone: Asia/Dhaka
+author:
+  name: মোঃ লিমন মিয়া
+  username: "@limonchacchu"
+  role: শিক্ষার্থী
+  interests:
+    - ভ্রমণ
+    - লেখালেখি
+  image: /assets/images/profile-placeholder.svg
+social:
+  tiktok: ""
+  youtube: ""
+  instagram: ""
+  facebook: ""
+collections:
+  pages:
+    output: true
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+      author: মোঃ লিমন মিয়া
+      lang: bn
+markdown: kramdown
+permalink: /blog/:title/
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor

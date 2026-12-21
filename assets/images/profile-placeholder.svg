@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 900" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="720" y2="900" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#e7eee6"/><stop offset="1" stop-color="#c5d6c9"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0v32" fill="none" stroke="#173f35" stroke-opacity=".06"/>
+    </pattern>
+  </defs>
+  <path fill="url(#bg)" d="M0 0h720v900H0z"/>
+  <path fill="url(#grid)" d="M0 0h720v900H0z"/>
+  <circle cx="360" cy="320" r="118" fill="#173f35" fill-opacity=".09"/>
+  <circle cx="360" cy="286" r="64" fill="#173f35" fill-opacity=".55"/>
+  <path d="M225 510c15-96 67-145 135-145s120 49 135 145" fill="#173f35" fill-opacity=".55"/>
+  <rect x="166" y="641" width="388" height="48" rx="24" fill="#173f35"/>
+  <text x="360" y="672" fill="#fff" font-family="Arial,sans-serif" font-size="16" letter-spacing="3" text-anchor="middle">YOUR PHOTO GOES HERE</text>
+</svg>

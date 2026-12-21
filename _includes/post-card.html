@@ -1,0 +1,18 @@
+<article class="post-card">
+  <a class="post-card-link" href="{{ include.post.url | relative_url }}">
+    {% if include.post.cover %}
+    <img class="post-card-image" src="{{ include.post.cover | relative_url }}" alt="{{ include.post.cover_alt | default: include.post.title | escape }}" loading="lazy">
+    {% else %}
+    <div class="post-card-art" aria-hidden="true"><span>LM</span></div>
+    {% endif %}
+    <div class="post-card-body">
+      <p class="post-card-category">{{ include.post.category | default: "লেখা" }}</p>
+      <h3>{{ include.post.title }}</h3>
+      <p class="post-card-description">{{ include.post.description | default: include.post.excerpt | strip_html | truncate: 120 }}</p>
+      <div class="post-card-meta">
+        <time datetime="{{ include.post.date | date_to_xmlschema }}">{{ include.post.date | date: "%-d %B %Y" }}</time>
+        <span>পড়ুন <span aria-hidden="true">↗</span></span>
+      </div>
+    </div>
+  </a>
+</article>

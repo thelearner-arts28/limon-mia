@@ -1,0 +1,24 @@
+- slug: personal-diary
+  name: ব্যক্তিগত ডায়েরি
+- slug: life-experiences
+  name: জীবনের অভিজ্ঞতা
+- slug: thoughts-feelings
+  name: ভাবনা ও অনুভূতি
+- slug: poetry-literature
+  name: কবিতা ও সাহিত্য
+- slug: stories-fiction
+  name: গল্প ও কল্পকাহিনি
+- slug: captions-status
+  name: ক্যাপশন ও স্ট্যাটাস
+- slug: friendship-relationships
+  name: বন্ধুত্ব ও সম্পর্ক
+- slug: education-learning
+  name: শিক্ষা ও শেখা
+- slug: technology-web-development
+  name: প্রযুক্তি ও ওয়েব ডেভেলপমেন্ট
+- slug: travel-adventures
+  name: ভ্রমণ ও অ্যাডভেঞ্চার
+- slug: tips-tutorials
+  name: টিপস ও টিউটোরিয়াল
+- slug: miscellaneous
+  name: বিবিধ

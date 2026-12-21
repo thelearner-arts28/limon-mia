@@ -1,0 +1,62 @@
+---
+layout: default
+---
+<article class="article-shell">
+  <header class="article-heading">
+    <a class="back-link" href="{{ '/blog/' | relative_url }}">← সব লেখা</a>
+    <p class="eyebrow">{{ page.category | default: "লেখা" }}</p>
+    <h1>{{ page.title }}</h1>
+    {% if page.description %}<p class="article-deck">{{ page.description }}</p>{% endif %}
+    <div class="article-meta">
+      <span>{{ page.author | default: site.author.name }}</span>
+      <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%-d %B %Y" }}</time>
+      <span data-reading-time data-reading-target="article-content"></span>
+    </div>
+  </header>
+
+  {% if page.cover %}
+  <figure class="article-cover">
+    <img src="{{ page.cover | relative_url }}" alt="{{ page.cover_alt | default: page.title | escape }}" fetchpriority="high">
+  </figure>
+  {% endif %}
+
+  <div class="article-tools">
+    <button class="button button-quiet" type="button" data-copy-article>লেখা কপি</button>
+    <button class="button button-quiet" type="button" data-share-article>শেয়ার</button>
+    <span class="tool-feedback" aria-live="polite"></span>
+  </div>
+
+  <div class="prose article-content" id="article-content">{{ content }}</div>
+
+  {% if page.gallery and page.gallery.size > 0 %}
+  <section class="article-gallery" aria-label="ছবির গ্যালারি">
+    {% for image in page.gallery %}
+    <img src="{{ image.src | relative_url }}" alt="{{ image.alt | escape }}" loading="lazy">
+    {% endfor %}
+  </section>
+  {% endif %}
+
+  {% if page.video_embed %}
+  <div class="video-frame">
+    <iframe src="{{ page.video_embed | escape }}" title="{{ page.video_title | default: page.title | escape }}" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+  </div>
+  {% endif %}
+
+  <section class="related-section">
+    <div class="section-heading">
+      <div><p class="eyebrow">আরও পড়ুন</p><h2>সম্পর্কিত লেখা</h2></div>
+    </div>
+    <div class="post-grid">
+      {% assign related_posts = site.posts | where: "category", page.category | where_exp: "post", "post.url != page.url" | limit: 2 %}
+      {% for post in related_posts %}
+        {% include post-card.html post=post %}
+      {% else %}
+        <p class="empty-note">এই বিষয়ের আরও লেখা পরে এখানে দেখা যাবে।</p>
+      {% endfor %}
+    </div>
+    <nav class="post-navigation" aria-label="লেখা নেভিগেশন">
+      {% if page.previous %}<a href="{{ page.previous.url | relative_url }}">← {{ page.previous.title }}</a>{% endif %}
+      {% if page.next %}<a href="{{ page.next.url | relative_url }}">{{ page.next.title }} →</a>{% endif %}
+    </nav>
+  </section>
+</article>

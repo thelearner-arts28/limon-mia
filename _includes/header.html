@@ -1,0 +1,22 @@
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="{{ '/' | relative_url }}" aria-label="LIMON MIA হোম">
+      <img src="{{ '/assets/images/brand-mark.svg' | relative_url }}" width="36" height="36" alt="">
+      <span>LIMON <strong>MIA</strong></span>
+    </a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation">
+      <span class="sr-only">মেনু খুলুন</span><span></span><span></span>
+    </button>
+    <nav class="primary-navigation" id="primary-navigation" aria-label="প্রধান নেভিগেশন">
+      <a href="{{ '/' | relative_url }}">হোম</a>
+      <a href="{{ '/blog/' | relative_url }}">লেখা</a>
+      <a href="{{ '/categories/' | relative_url }}">বিষয়</a>
+      <a href="{{ '/travel/' | relative_url }}">ভ্রমণ</a>
+      <a href="{{ '/about/' | relative_url }}">পরিচিতি</a>
+      <a href="{{ '/contact/' | relative_url }}">যোগাযোগ</a>
+      <button class="theme-toggle" type="button" aria-label="রঙের থিম বদলান" title="থিম বদলান">
+        <span aria-hidden="true">◐</span>
+      </button>
+    </nav>
+  </div>
+</header>

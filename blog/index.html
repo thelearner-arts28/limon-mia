@@ -1,0 +1,29 @@
+---
+layout: page
+title: সব লেখা
+description: ব্যক্তিগত ডায়েরি, ভ্রমণ, ভাবনা ও শেখার গল্প—এক জায়গায়।
+permalink: /blog/
+---
+<div class="blog-controls">
+  <label class="search-field">
+    <span class="sr-only">লেখা খুঁজুন</span>
+    <span aria-hidden="true">⌕</span>
+    <input type="search" id="post-search" placeholder="শিরোনাম বা বিষয় দিয়ে খুঁজুন…" autocomplete="off">
+  </label>
+  <label class="filter-field">
+    <span class="sr-only">বিষয় বেছে নিন</span>
+    <select id="category-filter">
+      <option value="">সব বিষয়</option>
+      {% for category in site.data.categories %}<option value="{{ category.name | escape }}">{{ category.name }}</option>{% endfor %}
+    </select>
+  </label>
+</div>
+<p class="result-count" id="result-count" aria-live="polite"></p>
+<div class="post-grid" id="post-list">
+  {% for post in site.posts %}
+    {% include post-card.html post=post %}
+  {% endfor %}
+</div>
+<p class="empty-note{% if site.posts.size > 0 %} is-hidden{% endif %}" id="no-posts">এখনো কোনো লেখা প্রকাশিত হয়নি। নতুন লেখা এলে এখানে দেখা যাবে।</p>
+<p class="empty-note is-hidden" id="no-results">এই খোঁজে কোনো লেখা মেলেনি। অন্য শব্দ দিয়ে চেষ্টা করুন।</p>
+<nav class="pagination" id="pagination" aria-label="লেখার পৃষ্ঠা"></nav>

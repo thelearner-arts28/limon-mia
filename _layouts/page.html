@@ -1,0 +1,11 @@
+---
+layout: default
+---
+<section class="page-shell">
+  <header class="page-heading">
+    <p class="eyebrow">{{ page.eyebrow | default: "LIMON MIA" }}</p>
+    <h1>{{ page.title }}</h1>
+    {% if page.description %}<p class="page-intro">{{ page.description }}</p>{% endif %}
+  </header>
+  <div class="prose">{{ content }}</div>
+</section>
