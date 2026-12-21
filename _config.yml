@@ -12,11 +12,6 @@ author:
     - ভ্রমণ
     - লেখালেখি
   image: /assets/images/limon-profile.png
-social:
-  tiktok: ""
-  youtube: ""
-  instagram: ""
-  facebook: ""
 collections:
   pages:
     output: true

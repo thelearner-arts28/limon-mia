@@ -30,8 +30,8 @@ Posts are published automatically when pushed to `main`. Categories are listed i
 
 ## Personalize
 
-- Replace `assets/images/profile-placeholder.svg` with your own profile photo and update `author.image` in `_config.yml`.
-- Add only verified social profile URLs under `social` in `_config.yml`.
+- The profile photo is `assets/images/limon-profile.png`; update `author.image` in `_config.yml` to use another image.
+- Edit `_data/social.yml` to add or change verified social profiles. The homepage, About page, Contact page, and footer use this shared list.
 - Cover images can be stored in `assets/images/` and referenced from post front matter.
 
 ## GitHub Pages

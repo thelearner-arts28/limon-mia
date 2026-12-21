@@ -1,0 +1,12 @@
+<div class="social-cards">
+  {% for profile in site.data.social %}
+  <a class="social-card social-card--{{ profile.icon }}" href="{{ profile.url | escape }}" target="_blank" rel="noopener noreferrer" aria-label="LIMON MIA-এর {{ profile.label }} {{ profile.handle }} — নতুন ট্যাবে খুলুন">
+    <span class="social-card-icon">{% include social-icon.html icon=profile.icon %}</span>
+    <span class="social-card-copy">
+      <strong>{{ profile.name }}</strong>
+      <span>{{ profile.handle }}</span>
+    </span>
+    <span class="social-card-arrow" aria-hidden="true">↗</span>
+  </a>
+  {% endfor %}
+</div>

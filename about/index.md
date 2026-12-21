@@ -20,4 +20,9 @@ permalink: /about/
   <div><dt>অনলাইন পরিচিতি</dt><dd>{{ site.author.username }}</dd></div>
   <div><dt>শখ ও আগ্রহ</dt><dd>{{ site.author.interests | join: " · " }}</dd></div>
 </dl>
+<section class="about-social" aria-labelledby="about-social-title">
+  <p class="eyebrow">অনলাইনে যুক্ত হোন</p>
+  <h2 id="about-social-title">আমার সামাজিক প্রোফাইল</h2>
+  {% include social-icons.html class="social-icon-links--about" label="আমার সামাজিক প্রোফাইল" %}
+</section>
 <div class="notice-box"><strong>একটি কথা:</strong> ব্যক্তিগত নিরাপত্তার জন্য এখানে সংবেদনশীল ব্যক্তিগত তথ্য প্রকাশ করা হয়নি।</div>

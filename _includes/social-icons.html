@@ -1,0 +1,7 @@
+<nav class="social-icon-links {{ include.class }}" aria-label="{{ include.label | default: 'সামাজিক যোগাযোগমাধ্যম' }}">
+  {% for profile in site.data.social %}
+  <a class="social-icon-link social-icon-link--{{ profile.icon }}" href="{{ profile.url | escape }}" target="_blank" rel="noopener noreferrer" aria-label="{{ profile.label }}: {{ profile.handle }} — নতুন ট্যাবে খুলুন">
+    {% include social-icon.html icon=profile.icon %}
+  </a>
+  {% endfor %}
+</nav>

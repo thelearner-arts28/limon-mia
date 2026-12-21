@@ -1,0 +1,20 @@
+- name: Facebook
+  label: Facebook Page
+  handle: LIMONCHACCHU0
+  url: https://www.facebook.com/LIMONCHACCHU0
+  icon: facebook
+- name: YouTube
+  label: YouTube Channel
+  handle: "@limonchacchu"
+  url: https://www.youtube.com/@limonchacchu
+  icon: youtube
+- name: Instagram
+  label: Instagram
+  handle: "@limonchacchu"
+  url: https://www.instagram.com/limonchacchu/
+  icon: instagram
+- name: TikTok
+  label: TikTok
+  handle: "@limonchacchu"
+  url: https://www.tiktok.com/@limonchacchu
+  icon: tiktok
