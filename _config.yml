@@ -12,6 +12,7 @@ author:
     - ভ্রমণ
     - লেখালেখি
   image: /assets/images/limon-profile.png
+  email: limonchacchu@gmail.com
 collections:
   pages:
     output: true

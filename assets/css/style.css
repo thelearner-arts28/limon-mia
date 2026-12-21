@@ -193,6 +193,14 @@ h1, h2, h3, p { margin-top: 0; }
 .social-list { display: grid; max-width: 580px; gap: .6rem; margin: 2rem auto; }
 .social-link { display: flex; justify-content: space-between; padding: .9rem 1rem; border: 1px solid var(--line); border-radius: 5px; color: var(--green); font-weight: 600; }
 .social-link:hover { border-color: var(--green-2); background: var(--sage); }
+.email-contact { display: flex; max-width: 1000px; align-items: center; justify-content: space-between; gap: 1.25rem; margin: 2.25rem 0 2.5rem; padding: 1.25rem 1.35rem; border: 1px solid var(--line); border-radius: 8px; background: var(--sage); }
+.email-contact .eyebrow { margin-bottom: .15rem; }
+.email-contact h2 { margin: 0; color: var(--green); font-size: 1.25rem; }
+.email-contact a { display: flex; min-width: 0; align-items: center; gap: .65rem; color: var(--green); }
+.email-contact a span { display: grid; width: 38px; height: 38px; flex: 0 0 38px; place-items: center; border-radius: 50%; background: var(--surface); color: #a07836; }
+.email-contact a strong { overflow-wrap: anywhere; font-size: .9rem; }
+.email-contact a:hover strong, .footer-email:hover { text-decoration: underline; text-underline-offset: 3px; }
+.footer-email { color: #b9c8bd; font-size: .78rem; }
 
 .blog-controls { display: grid; grid-template-columns: 1fr 240px; gap: .75rem; margin-bottom: .8rem; }
 .search-field, .filter-field { display: flex; min-height: 50px; align-items: center; gap: .65rem; padding: 0 .9rem; border: 1px solid var(--line); border-radius: 5px; background: var(--surface); color: #879188; }
@@ -294,6 +302,8 @@ body.dark-mode .social-icon-links--footer .social-icon-link { background: rgb(25
   .social-card--facebook .social-card-copy > span { font-size: .6rem; letter-spacing: -.025em; }
   .social-heading > p:last-child { font-size: .88rem; }
   .about-social { padding: 1rem; }
+  .email-contact { align-items: flex-start; flex-direction: column; }
+  .email-contact a strong { font-size: .82rem; }
   .section-heading { align-items: start; }
   .section-heading h2 { font-size: 1.9rem; }
   .section-heading > .text-link { margin-top: 1.25rem; font-size: .78rem; }
