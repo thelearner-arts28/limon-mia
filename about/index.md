@@ -5,7 +5,7 @@ description: শিক্ষার্থী, লেখক হতে চাওয
 permalink: /about/
 ---
 <div class="about-profile">
-  <img src="{{ site.author.image | relative_url }}" alt="মোঃ লিমন মিয়ার প্রোফাইল ছবির স্থানধারক" loading="lazy">
+  <img src="{{ site.author.image | relative_url }}" alt="মোঃ লিমন মিয়ার প্রোফাইল ছবি" loading="lazy">
   <div>
     <p class="eyebrow">নমস্কার, আমি</p>
     <h2>মোঃ লিমন মিয়া</h2>

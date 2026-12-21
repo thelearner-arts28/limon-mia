@@ -59,9 +59,8 @@ h1, h2, h3, p { margin-top: 0; }
 .hero-handle { margin: 2.3rem 0 0; color: #879188; font-size: .8rem; }
 .hero-handle span { padding: 0 .35rem; color: #c4a25a; }
 .hero-visual { position: relative; width: min(100%, 440px); justify-self: center; padding: 1rem 1.15rem 1.2rem 0; }
-.portrait-frame { position: relative; z-index: 1; aspect-ratio: 4 / 4.7; overflow: hidden; border: 10px solid var(--surface); border-radius: 48% 48% 12px 12px; background: var(--sage); box-shadow: var(--shadow); transform: rotate(2deg); }
+.portrait-frame { position: relative; z-index: 1; aspect-ratio: 1; overflow: hidden; border-radius: 50%; background: var(--sage); box-shadow: var(--shadow); transform: rotate(2deg); }
 .portrait-frame img { width: 100%; height: 100%; object-fit: cover; }
-.portrait-caption { position: absolute; right: 0; bottom: 1.2rem; left: 0; color: var(--green); font-size: .68rem; font-weight: 700; letter-spacing: .23em; text-align: center; }
 .visual-note { position: absolute; z-index: 2; right: -2.2rem; bottom: 3.2rem; padding: .55rem .85rem; border: 1px solid var(--line); border-radius: 3px; background: var(--surface); color: var(--green); font-size: .76rem; box-shadow: 0 8px 22px rgb(23 63 53 / 7%); transform: rotate(-3deg); }
 .visual-note span { padding-left: .4rem; color: #b07f35; }
 .hero-orbit { position: absolute; top: -1rem; right: -1.7rem; width: 145px; height: 145px; border: 1px solid #d5dccf; border-radius: 50%; }
