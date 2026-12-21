@@ -13,6 +13,11 @@ permalink: /about/
     <p>এই ওয়েবসাইট আমার ছোট্ট ডিজিটাল ঠিকানা—এখানে থাকবে আমার দেখা, শেখা ও অনুভব করা মুহূর্তগুলোর গল্প।</p>
   </div>
 </div>
-<h2>যা ভালো লাগে</h2>
-<div class="interest-pills"><span>ঘুরে বেড়ানো</span><span>নতুন কিছু শেখা</span><span>লেখালেখি</span><span>প্রযুক্তি</span></div>
+<h2>সংক্ষেপে</h2>
+<dl class="profile-facts">
+  <div><dt>নাম</dt><dd>{{ site.author.name }}</dd></div>
+  <div><dt>পেশা</dt><dd>{{ site.author.role }}</dd></div>
+  <div><dt>অনলাইন পরিচিতি</dt><dd>{{ site.author.username }}</dd></div>
+  <div><dt>শখ ও আগ্রহ</dt><dd>{{ site.author.interests | join: " · " }}</dd></div>
+</dl>
 <div class="notice-box"><strong>একটি কথা:</strong> ব্যক্তিগত নিরাপত্তার জন্য এখানে সংবেদনশীল ব্যক্তিগত তথ্য প্রকাশ করা হয়নি।</div>
