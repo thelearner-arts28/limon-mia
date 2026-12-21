@@ -171,6 +171,17 @@ h1, h2, h3, p { margin-top: 0; }
 .profile-facts > div { padding: .75rem 1rem; border: 1px solid var(--line); border-radius: 5px; background: var(--surface); }
 .profile-facts dt { color: #a07836; font-size: .75rem; font-weight: 700; }
 .profile-facts dd { margin: .15rem 0 0; color: var(--green); font-size: .92rem; font-weight: 600; }
+.story-prose { max-width: 740px; margin: 3rem auto 3.5rem; color: #435149; }
+.story-prose h2 { margin: 2.5rem 0 .75rem; color: var(--green); font-size: clamp(1.35rem, 3vw, 1.7rem); line-height: 1.45; }
+.story-prose p { margin: 0 0 1.15rem; font-size: 1rem; line-height: 2; }
+.story-lead { color: var(--green); font-size: 1.08rem !important; text-align: center; }
+.story-lead strong { color: var(--green); }
+.story-prose blockquote { margin: 1.5rem 0 2rem; padding: 1.1rem 1.25rem; border: 0; border-left: 3px solid var(--gold); border-radius: 0 5px 5px 0; background: var(--sage); color: var(--green); font-size: 1.05rem; font-weight: 650; line-height: 1.9; }
+.story-prose ul { margin: .25rem 0 1.5rem; padding-left: 1.35rem; }
+.story-prose li { margin-bottom: .35rem; line-height: 1.9; }
+.story-signoff { margin-top: 2.5rem !important; text-align: center; }
+.story-signoff strong { display: inline-block; margin-top: .35rem; }
+.story-motto { color: #a07836; font-size: .78rem !important; font-weight: 750; letter-spacing: .12em; text-align: center; }
 .notice-box { max-width: 740px; margin: 2rem auto; padding: 1rem 1.2rem; border-radius: 5px; background: #f1ecdf; color: #60543f; font-size: .88rem; }
 .category-list { display: grid; gap: 2.5rem; }
 .category-group { scroll-margin-top: 6rem; padding-bottom: 2rem; border-bottom: 1px solid var(--line); }
