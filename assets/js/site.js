@@ -1,5 +1,45 @@
 (() => {
   const body = document.body;
+  const progress = document.querySelector(".reading-progress span");
+  if (progress) {
+    const updateProgress = () => {
+      const scrollable = document.documentElement.scrollHeight - window.innerHeight;
+      const percent = scrollable > 0 ? Math.min(100, (window.scrollY / scrollable) * 100) : 0;
+      progress.style.width = `${percent}%`;
+    };
+    updateProgress();
+    window.addEventListener("scroll", updateProgress, { passive: true });
+  }
+
+  const navigationLinks = document.querySelectorAll(".primary-navigation > a");
+  const currentPath = window.location.pathname.replace(/\/+$/, "") || "/";
+  navigationLinks.forEach((link) => {
+    const linkPath = new URL(link.href).pathname.replace(/\/+$/, "") || "/";
+    if (linkPath === currentPath || (currentPath !== "/" && linkPath !== "/" && currentPath.startsWith(linkPath))) {
+      link.setAttribute("aria-current", "page");
+    }
+  });
+
+  if ("IntersectionObserver" in window) {
+    const revealTargets = document.querySelectorAll(
+      ".hero-copy, .hero-visual, .section-heading, .post-card, .category-tile, .about-band-inner, .social-heading, .social-card, .profile-facts, .story-prose"
+    );
+    revealTargets.forEach((target, index) => {
+      target.classList.add("reveal-ready");
+      if (target.classList.contains("post-card") || target.classList.contains("social-card")) {
+        target.style.setProperty("--reveal-index", String(index % 4));
+      }
+    });
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("is-visible");
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12, rootMargin: "0px 0px -40px" });
+    revealTargets.forEach((target) => observer.observe(target));
+  }
   const themeButton = document.querySelector(".theme-toggle");
   const menuButton = document.querySelector(".menu-toggle");
   const navigation = document.querySelector(".primary-navigation");
