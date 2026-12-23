@@ -7,7 +7,7 @@ permalink: /about/
 <div class="about-profile">
   <img src="{{ site.author.image | relative_url }}" alt="মোঃ লিমন মিয়ার প্রোফাইল ছবি" loading="lazy">
   <div>
-    <p class="eyebrow">নমস্কার, আমি</p>
+    <p class="eyebrow">আসসালামু আলাইকুম, আমি</p>
     <h2>মোঃ লিমন মিয়া</h2>
     <p>অনলাইনে অনেকে আমাকে <strong>Limon Chachchu</strong> নামে চেনেন। আমি একজন শিক্ষার্থী; আমার পথচলার শুরু সাধারণ ও ছোট, কিন্তু স্বপ্ন ও আগ্রহের জগৎ বিশাল।</p>
     <p>এখানে জমে আছে শিক্ষা, সৃজনশীলতা, প্রযুক্তি, ভ্রমণ এবং প্রতিনিয়ত নিজের পরিচয় গড়ে তোলার গল্প।</p>
